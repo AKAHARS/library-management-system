@@ -5,7 +5,7 @@ This is a library management API Backend for the management of users and the boo
 # Routes and the Endpoints
 ## /users
 GET: Get all the list of users in the system
-POST: Craete/Register a new user
+POST: create/Register a new user
 
 ## /users{id}
 GET: Get a user by their ID 
